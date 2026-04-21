@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Login - Investment Tracker</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .card { background: white; padding: 60px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); width: 550px; }
+        h2 { text-align: center; color: #185FA5; margin-bottom: 10px; font-size: 32px; }
+        p { text-align: center; color: #888; margin-bottom: 30px; font-size: 16px; }
+        input { width: 100%; padding: 16px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; }
+        button { width: 100%; padding: 16px; background: #185FA5; color: white; border: none; border-radius: 8px; font-size: 18px; cursor: pointer; }
+        button:hover { background: #134d8a; }
+        .signup-link { text-align: center; margin-top: 20px; font-size: 15px; }
+        .signup-link a { color: #185FA5; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>InvestTrack</h2>
+        <p>Login to your account</p>
+        <form method="post" th:action="@{/login}">
+            <input type="email" name="email" placeholder="Email Address" required/>
+            <input type="password" name="password" placeholder="Password" required/>
+            <button type="submit">Login</button>
+        </form>
+        <div class="signup-link">
+            Don't have an account? <a href="/signup">Sign Up</a>
+        </div>
+    </div>
+</body>
+</html>
